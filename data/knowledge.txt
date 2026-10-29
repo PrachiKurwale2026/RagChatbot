@@ -1,0 +1,439 @@
+PYTHON
+
+Python is a high-level, interpreted programming language widely used in web development, automation, data analysis, machine learning, artificial intelligence, and scripting.
+
+Python is popular in machine learning because it has libraries such as NumPy, Pandas, Matplotlib, Scikit-learn, PyTorch, TensorFlow, and Transformers.
+
+
+ARTIFICIAL INTELLIGENCE
+
+Artificial Intelligence (AI) is a field of computer science that focuses on creating systems that can perform tasks that normally require human intelligence.
+
+Examples of AI tasks include understanding language, recognizing images, making predictions, solving problems, and making decisions.
+
+
+MACHINE LEARNING
+
+Machine Learning (ML) is a subset of Artificial Intelligence.
+
+Machine learning allows computers to learn patterns from data and make predictions or decisions without being explicitly programmed for every task.
+
+A typical machine learning workflow includes collecting data, cleaning data, exploring data, preparing features, splitting the data, training a model, evaluating the model, and deploying the model.
+
+
+SUPERVISED LEARNING
+
+Supervised learning is a machine learning approach where a model learns from labeled data.
+
+Labeled data means that each training example contains input features and a known target or output.
+
+For example, if we want to predict whether a student is at risk, features could include attendance, practice hours, and quiz score, while the target could be "At Risk" or "On Track".
+
+Common supervised learning algorithms include linear regression, logistic regression, decision trees, random forests, KNN, and SVM.
+
+
+UNSUPERVISED LEARNING
+
+Unsupervised learning works with data that does not have labeled target values.
+
+The model tries to discover hidden patterns, structures, or groups in the data.
+
+Common unsupervised learning techniques include clustering and dimensionality reduction.
+
+Examples include K-Means clustering and PCA.
+
+
+REGRESSION VS CLASSIFICATION
+
+Regression is used when the target output is a continuous numerical value.
+
+Examples of regression include predicting house prices, temperature, salary, or sales.
+
+Classification is used when the target output belongs to one or more categories.
+
+Examples of classification include spam vs not spam, fraud vs legitimate, or predicting whether a student is At Risk, On Track, or Excellent.
+
+
+LINEAR REGRESSION
+
+Linear regression is a supervised learning algorithm used to predict a continuous numerical value.
+
+It assumes a linear relationship between input features and the target variable.
+
+For one feature, the basic equation is:
+
+y = mx + b
+
+where y is the predicted value, x is the input feature, m is the slope, and b is the intercept.
+
+For multiple features, the equation can be represented as:
+
+y = b0 + b1x1 + b2x2 + ... + bnxn
+
+The model learns the coefficients during training.
+
+Linear regression commonly uses Mean Squared Error (MSE) as a loss function.
+
+The main advantage of linear regression is that it is simple and interpretable. A limitation is that it may perform poorly when the relationship between features and target is highly non-linear.
+
+
+LOGISTIC REGRESSION
+
+Logistic regression is a supervised learning algorithm mainly used for classification.
+
+Although its name contains regression, it predicts the probability of a class.
+
+Logistic regression uses the sigmoid function to convert a numerical value into a probability between 0 and 1.
+
+The sigmoid function is:
+
+sigmoid(z) = 1 / (1 + e^-z)
+
+For binary classification, a threshold such as 0.5 can be used to convert probability into a class prediction.
+
+Logistic regression is useful for binary classification and can also be extended to multiclass classification.
+
+Common evaluation metrics include accuracy, precision, recall, F1-score, and ROC-AUC.
+
+
+DECISION TREE
+
+A decision tree is a supervised learning algorithm that makes predictions using a tree-like structure.
+
+The tree contains nodes, branches, and leaf nodes.
+
+At each decision node, the algorithm selects a feature and a condition that best separates the data.
+
+For classification, decision trees can use measures such as Gini impurity or entropy.
+
+For regression, decision trees can use measures based on prediction error.
+
+Decision trees are easy to understand and interpret but can easily overfit the training data if they become too deep.
+
+Common techniques to reduce overfitting include limiting maximum depth, minimum samples per leaf, and pruning.
+
+
+RANDOM FOREST
+
+Random Forest is an ensemble learning algorithm that combines multiple decision trees.
+
+Each tree is trained using a random sample of the training data and a random subset of features.
+
+For classification, the trees vote for the final class.
+
+For regression, the predictions of the trees are usually averaged.
+
+Random Forest generally reduces overfitting compared with a single decision tree and can handle non-linear relationships.
+
+Important hyperparameters include n_estimators, max_depth, min_samples_split, and max_features.
+
+
+KNN
+
+K-Nearest Neighbors (KNN) is a supervised learning algorithm that makes predictions based on nearby data points.
+
+For classification, KNN looks at the K closest training examples and uses majority voting.
+
+For regression, KNN can use the average of the nearest neighbors.
+
+Distance measures such as Euclidean distance are commonly used.
+
+Feature scaling is important for KNN because distance calculations are affected by feature magnitude.
+
+A small value of K can make the model sensitive to noise, while a large value can make the model less sensitive to local patterns.
+
+
+SVM
+
+Support Vector Machine (SVM) is a supervised learning algorithm used mainly for classification.
+
+SVM tries to find a decision boundary, called a hyperplane, that separates different classes.
+
+The algorithm tries to maximize the margin between the classes.
+
+Support vectors are the data points closest to the decision boundary.
+
+SVM can use kernel functions to handle non-linear relationships.
+
+Common kernels include linear, polynomial, and RBF.
+
+Feature scaling is usually important for SVM.
+
+
+CLUSTERING
+
+Clustering is an unsupervised learning technique that groups similar data points together.
+
+K-Means is a common clustering algorithm.
+
+K-Means chooses K cluster centers called centroids and repeatedly assigns data points to the nearest centroid and updates the centroids.
+
+This process continues until the cluster assignments or centroids stabilize.
+
+The value of K can be selected using techniques such as the elbow method or silhouette score.
+
+
+TRAINING, VALIDATION, AND TEST SET
+
+A dataset is commonly divided into training, validation, and test sets.
+
+The training set is used to learn model parameters.
+
+The validation set is used to tune hyperparameters and compare different models during development.
+
+The test set is used at the end to estimate how well the final model generalizes to unseen data.
+
+A common split can be 70% training, 15% validation, and 15% testing, although the exact split depends on the dataset size and problem.
+
+For small datasets, cross-validation can be more useful than creating a separate validation set.
+
+
+CROSS-VALIDATION
+
+Cross-validation is a technique used to evaluate how well a machine learning model generalizes.
+
+In K-Fold Cross-Validation, the dataset is divided into K folds.
+
+The model is trained on K-1 folds and evaluated on the remaining fold.
+
+This process is repeated until every fold has been used as the validation set.
+
+The final score is usually the average of all fold scores.
+
+Cross-validation helps provide a more reliable estimate of model performance, especially when the dataset is small.
+
+
+FEATURE ENGINEERING
+
+Feature engineering is the process of creating, transforming, or selecting useful input features for a machine learning model.
+
+Examples include extracting the day of the week from a date, calculating total spending from multiple transaction columns, creating interaction features, and converting text into numerical representations.
+
+Good feature engineering can improve model performance.
+
+Feature engineering should be performed carefully to avoid data leakage.
+
+
+FEATURE SCALING
+
+Feature scaling transforms numerical features so that they have comparable ranges.
+
+Two common methods are Standardization and Min-Max Scaling.
+
+Standardization transforms data so that it generally has mean 0 and standard deviation 1.
+
+The formula is:
+
+z = (x - mean) / standard deviation
+
+Min-Max Scaling transforms values into a specified range, commonly 0 to 1.
+
+Feature scaling is particularly important for algorithms based on distance or magnitude, such as KNN, SVM, and many gradient-based models.
+
+Tree-based algorithms generally do not require feature scaling.
+
+
+ENCODING
+
+Encoding converts categorical data into numerical representations that machine learning models can process.
+
+Label encoding assigns numerical values to categories.
+
+One-hot encoding creates a separate binary column for each category.
+
+For example, a Color feature containing Red, Blue, and Green can be converted into three binary columns.
+
+One-hot encoding is commonly used when categories do not have a natural order.
+
+
+OVERFITTING
+
+Overfitting occurs when a model learns the training data too closely, including noise and random patterns.
+
+An overfitted model usually performs very well on training data but poorly on unseen data.
+
+Common causes include overly complex models, too many features, small datasets, and insufficient regularization.
+
+Ways to reduce overfitting include collecting more data, using simpler models, regularization, cross-validation, pruning decision trees, dropout in neural networks, and early stopping.
+
+
+UNDERFITTING
+
+Underfitting occurs when a model is too simple to capture important patterns in the data.
+
+An underfitted model performs poorly on both training and unseen data.
+
+Possible solutions include using a more complex model, adding useful features, reducing excessive regularization, or training for longer when appropriate.
+
+
+BIAS AND VARIANCE
+
+Bias is the error caused by overly strong assumptions or an overly simple model.
+
+High bias can lead to underfitting.
+
+Variance is the error caused by a model being too sensitive to the training data.
+
+High variance can lead to overfitting.
+
+The bias-variance tradeoff means that machine learning models need an appropriate balance between simplicity and flexibility.
+
+
+EVALUATION METRICS
+
+Evaluation metrics measure how well a machine learning model performs.
+
+For regression, common metrics include Mean Absolute Error (MAE), Mean Squared Error (MSE), Root Mean Squared Error (RMSE), and R-squared.
+
+MAE measures the average absolute difference between actual and predicted values.
+
+MSE calculates the average squared difference between actual and predicted values.
+
+RMSE is the square root of MSE.
+
+R-squared measures how much of the variation in the target is explained by the model.
+
+
+CLASSIFICATION METRICS
+
+Accuracy is the proportion of predictions that are correct.
+
+Precision measures how many predicted positive cases are actually positive.
+
+Recall measures how many actual positive cases were correctly identified.
+
+F1-score is the harmonic mean of precision and recall.
+
+A confusion matrix shows true positives, true negatives, false positives, and false negatives.
+
+Accuracy can be misleading when classes are highly imbalanced, so precision, recall, F1-score, or other appropriate metrics may be preferred.
+
+
+DATA LEAKAGE
+
+Data leakage occurs when information that should not be available during training is accidentally used by the model.
+
+This can cause unrealistically high evaluation performance.
+
+Examples include using future information to predict the past or calculating preprocessing statistics using the entire dataset before splitting.
+
+To prevent leakage, preprocessing and feature engineering should be performed using only the training data when appropriate.
+
+
+RAG
+
+RAG stands for Retrieval-Augmented Generation.
+
+A RAG system retrieves relevant information from an external knowledge source and provides that information to a language model as context before generating an answer.
+
+A typical RAG pipeline contains document loading, text chunking, embedding generation, vector database storage, similarity search, context construction, and language model generation.
+
+RAG can help a language model answer questions using private or domain-specific information without requiring the model to be retrained on that information.
+
+
+EMBEDDINGS
+
+An embedding is a numerical representation of text, images, or other data.
+
+Text embeddings represent the semantic meaning of text as numerical vectors.
+
+Semantically similar texts tend to have embeddings that are closer together in vector space.
+
+Embedding models are commonly used for semantic search, recommendation systems, clustering, and RAG.
+
+
+VECTOR DATABASE
+
+A vector database stores numerical vector representations called embeddings.
+
+It allows applications to search for information based on semantic similarity.
+
+In a RAG system, documents are converted into embeddings and stored in a vector database.
+
+When a user asks a question, the question is also converted into an embedding. The vector database then retrieves the most similar document chunks.
+
+
+CHUNKING
+
+Chunking is the process of splitting a large document into smaller pieces before creating embeddings.
+
+Large documents are divided because sending an entire document to a retrieval system or language model may be inefficient.
+
+Good chunking helps retrieval find relevant information.
+
+Chunk size and chunk overlap should be selected based on the type and structure of the documents.
+
+RecursiveCharacterTextSplitter is one commonly used text splitter in LangChain.
+
+
+LANGUAGE MODEL
+
+A language model is a machine learning model trained to understand and generate human language.
+
+Modern large language models can perform tasks such as question answering, summarization, translation, coding, and text generation.
+
+LLMs generate responses based on patterns learned during training and the context provided to them.
+
+
+PROMPT
+
+A prompt is an instruction or input given to a language model.
+
+A good prompt clearly describes the task, provides relevant context, and specifies the expected response.
+
+In RAG, the prompt usually contains the user's question together with the retrieved context.
+
+
+HALLUCINATION
+
+An AI hallucination occurs when a language model generates information that is unsupported, incorrect, or fabricated.
+
+RAG can reduce hallucinations by providing relevant external context to the model, but RAG does not guarantee that every generated answer will be correct.
+
+A good RAG system should instruct the model to rely on the retrieved context and avoid inventing information when the answer is not available.
+
+
+MODEL TRAINING
+
+Training is the process where a machine learning model learns parameters from training data.
+
+The model makes predictions, calculates a loss or error, and updates its parameters to reduce that error.
+
+The exact optimization process depends on the algorithm.
+
+Neural networks commonly use gradient descent and backpropagation during training.
+
+
+GRADIENT DESCENT
+
+Gradient descent is an optimization algorithm used to minimize a model's loss function.
+
+The algorithm calculates the gradient of the loss with respect to model parameters and updates the parameters in the direction that reduces the loss.
+
+The learning rate controls the size of each parameter update.
+
+A learning rate that is too large can cause unstable training, while one that is too small can make training very slow.
+
+
+BACKPROPAGATION
+
+Backpropagation is an algorithm used to calculate gradients in neural networks.
+
+During the forward pass, the network generates a prediction.
+
+The loss function measures the difference between the prediction and the target.
+
+During the backward pass, gradients are calculated from the output layer toward earlier layers using the chain rule.
+
+An optimizer such as gradient descent then uses these gradients to update the network's weights.
+
+
+NEURAL NETWORK
+
+A neural network is a machine learning model inspired by the structure of interconnected neurons.
+
+A basic neural network contains an input layer, one or more hidden layers, and an output layer.
+
+Each neuron applies weights, a bias, and an activation function.
+
+Neural networks are widely used for image recognition, natural language processing, speech recognition, recommendation systems, and many other tasks.
